@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta</title>
+    <link rel="stylesheet" href="../assets/CSS/styles.css">
+    <link rel="icon" href="../assets/IMG/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="grid-container">
+         <header class="header" id="cabecera">
+             <button class="enlace"><a href="../index.html" id="cabecera"><img  src="../assets/IMG/Hobby.png" alt="icono" class="icono"></a></button>
+            <table class="tabla1">
+                <tr>
+                    <th class="costura"><a href="#costura">Costura y Bordado</a></th>
+                    <th><a href="#">Artes marciales</a></th>
+                    <th><a href="">Música e instrumentos</a></th>
+                    <th><a href="">Pintura</a></th>
+            
+                </tr>
+            </table>
+         </header>
+
+          <aside class="seccion">
+            <nav aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../pages/Contacto.html">Contacto</a></li>
+                </ol>
+            </nav>
+        </aside>
+
+        <div class="contenido">
+            <div class="saludo">
+                <h1>Página de contacto</h1>
+            </div>
+                <fieldset class="encuesta"> 
+                    <legend>Datos personales</legend>
+                    <form action="hobby@hobby.com" method="post" enctype="text/plain"  >
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+                    <br>
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido">
+                    <br>
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="Ingrese su correo electrónico" required>
+                        <br>  
+                    <label for="">En qué podemos ayudarte?</label>
+                    <textarea name="" id=""placeholder="cuentanos como podemos ayudarte"></textarea>
+                    <br>
+                    <br>
+                    <button type="submit">Enviar</button>
+                </fieldset> 
+
+        </div>
+    </div>
+    <div class="footer">
+            <a href="pages/Contacto.html">Contacto</a>
+            <a href="">Políticas de privacidad</a>
+            <a href="">Quienes somos</a>
+
+        </div>
+    
+</body>
+</html>

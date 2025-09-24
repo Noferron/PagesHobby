@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta</title>
+    <link rel="stylesheet" href="../assets/CSS/styles.css">
+    <link rel="icon" href="../assets/IMG/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="grid-container">
+         <header class="header" id="cabecera">
+            <button class="enlace"><a href="../index.html" id="cabecera"><img  src="../assets/IMG/Hobby.png" alt="icono" class="icono"></a></button>
+            <table class="tabla1">
+                <tr>
+                    <th class="costura"><a href="#costura">Costura y Bordado</a></th>
+                    <th><a href="#">Artes marciales</a></th>
+                    <th><a href="">Música e instrumentos</a></th>
+                    <th><a href="">Pintura</a></th>
+            
+                </tr>
+            </table>
+         </header>
+
+         <aside class="seccion">
+            <nav aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../pages/Encuesta.html">Encuesta</a></li>
+                </ol>
+            </nav>
+        </aside>
+
+        <div class="contenido">
+            <div class="saludo">
+            <h1>Comencemos con la encuesta para que puedas encontrar tu hobby</h1>
+            <p>La encuesta no pretende adivinar cual será el mejor hobby para ti, sino que te ofreceremos un grupo de hobbies que pueden encajar 
+                contigo y te daremos opciones de lugares cercanos donde desarrollarlos y/o conseguir los materiales necesarios para ello. 
+            </p>
+            </div>
+        
+         <section class="hobby">
+                <fieldset class="encuesta">
+                    <legend>¿Qué haces en tu tiempo libre?</legend>
+                    <br>1.-
+                    <br>
+                    <input type="radio" name="nada" id="nada">
+                    <label for="nada">Nada</label>
+                    <br>
+                    <input type="radio" name="salir" id="salir">
+                    <label for="salir">Salir</label>
+                    <br>2.-
+                    <br>
+                    <input type="radio" name="elige2" id="deporte">
+                    <label for="deporte">Eres activo/a físicamente</label>
+                    <br>
+                    <input type="radio" name="elige2" id="relax">
+                    <label for="relax">Prefiero algo tranquilo</label>
+                    <br>3.-
+                    <br>
+                    <input type="radio" name="elige3" id="gente">
+                    <label for="gente">Actividad en grupo</label>
+                    <br>
+                    <input type="radio" name="elige3" id="solo">
+                    <label for="solo">Actividad en solitario</label>
+                    <br>
+                    
+                </fieldset>
+                <fieldset class="encuesta">
+                    <legend>¿Has practicado algún deporte?</legend>
+                    <label for="deporte">Dinos cual o cuales</label>
+                    <br>
+                    <textarea placeholder="karate,futbol,yoga,natación,...">
+                        </textarea>
+                    <br>
+                    <label for="experiencia">Cual fue tu experiencia</label>
+                    <br>
+                    <textarea placeholder="Lo pratiqué con 10 años durante...">
+                        </textarea>
+                    <br>
+                </fieldset>
+                <fieldset class="encuesta">
+                    <legend>¿Qué te gusta hacer en casa?</legend>
+                    Tienes libros?
+                    <br>
+                    <label for="lectura">Sí</label>
+                    <input type="radio" name="libro" id="libro">
+                    <br>
+                    <label for="lectura">No</label>
+                    <input type="radio" name="libro">
+                    <br>
+                    <label for="experiencia">Qué generos has leido?</label>
+                    <br>
+                    <textarea placeholder="He leido algunos de fantasía y novela negra..."></textarea>
+                </fieldset>
+                <fieldset class="encuesta">
+                    <legend>De donde eres?</legend>
+                    <br>
+                    <label for="">Provincia</label>
+                    <br>
+                    <select name="provincia">
+                        <option value="Sevilla">Sevilla</option>
+                        <option value="Huelva">Huelva</option>
+                        <option value="Cadiz">Cádiz</option>
+                    </select>
+                    <br>
+                    <label for="">Localidad de Sevilla</label>
+                    <br>
+                    <select name="localidad" id="">
+                        <option value="Sevilla">Sevilla</option>
+                        <option value="Dos Hermanas">Dos Hermanas</option>
+                        <option value="Alcala">Alcalá de Guadaira</option>
+                        <option value="Utrera">Utrera</option>
+                    </select>
+                    <br>
+                    <label for="">Localidad de Cádiz</label>
+                    <br>
+                    <select name="localidad" id="">
+                        <option value="Cadiz">Cádiz</option>
+                        <option value="Jerez">Jerez de la Frontera</option>
+                        <option value="SanFernando">San Fernando</option>
+                        <option value="Chiclana">Chiclana</option>
+                    </select>
+                    <br>    
+                    <label for="">Localidad de Huelva</label>
+                    <br>
+                    <select name="localidad" id="">
+                        <option value="Huelva">Huelva</option>
+                        <option value="Lepe">Lepe</option>
+                        <option value="Isla Cristina">Isla Cristina</option>
+                    </select>
+                    <br>
+                    <br>
+                    <button type="submit">Enviar</button>
+                </fieldset>
+            </section>
+            </div>
+    </div>
+    <div class="footer">
+            <a href="pages/Contacto.html">Contacto</a>
+            <a href="">Políticas de privacidad</a>
+            <a href="">Quienes somos</a>
+
+        </div>
+</body>
+</html>
